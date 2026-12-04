@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://visitor-winners-containers-containers.trycloudflare.com
+secrets:
+    JIRA_TOKEN:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-0aafc52576a5b4dd/trusted-jira_token
